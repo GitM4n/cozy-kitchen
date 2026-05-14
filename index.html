@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0 user-scalable=no"
+    />
+    <title>cozy-kitchen</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="header__inner">
+          <div class="header__logo">
+            <img src="/public/logo.svg" alt="logo" class="header__logo_img" />
+            <div class="header__logo_text">
+              <span>Уютная</span>
+              <span>Кухня</span>
+            </div>
+          </div>
+
+          <nav class="header__navbar">
+            <ul class="header__navbar_list">
+              <li class="header__navbar_list-item">
+                <a href="#">Меню</a>
+              </li>
+              <li class="header__navbar_list-item-accent">
+                <a href="#form">К бронированию</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="main__content container">
+        <section class="hero">
+          <div class="hero__img_container">
+            <img class="hero__img" src="/src/assets/img/hero.jpg" />
+          </div>
+
+          <h1 class="hero__title">Домашняя кухня в центре города</h1>
+
+          <p class="hero__description">
+            Бронируйте стол онлайн — мы подготовим всё к вашему приходу.
+          </p>
+
+          <a href="#form" class="button-primary hero__action">
+            Забронировать стол
+          </a>
+        </section>
+
+        <section class="cta">
+          <p>
+            Нравится атмосфера?
+            <a href="#form" class="cta__text-accent"
+              >перейти к форме бронирования</a
+            >
+          </p>
+        </section>
+
+        <section class="slider">
+          <button class="btn prev">‹</button>
+
+          <div class="slider__wrapper">
+            <div class="slider__container">
+              <ul class="slider__items">
+                <li class="slider__item">
+                  <img
+                    src="/src/assets/img/slider/c1.jpg"
+                    draggable="false"
+                    alt=""
+                  />
+                </li>
+                <li class="slider__item">
+                  <img
+                    src="/src/assets/img/slider/c2.jpg"
+                    draggable="false"
+                    alt=""
+                  />
+                </li>
+                <li class="slider__item">
+                  <img
+                    src="/src/assets/img/slider/c3.jpg"
+                    draggable="false"
+                    alt=""
+                  />
+                </li>
+                <li class="slider__item">
+                  <img
+                    src="/src/assets/img/slider/c4.jpg"
+                    draggable="false"
+                    alt=""
+                  />
+                </li>
+                <li class="slider__item">
+                  <img
+                    src="/src/assets/img/slider/c5.jpg"
+                    draggable="false"
+                    alt=""
+                  />
+                </li>
+                <li class="slider__item">
+                  <img
+                    src="/src/assets/img/slider/c6.jpg"
+                    draggable="false"
+                    alt=""
+                  />
+                </li>
+                <li class="slider__item">
+                  <img
+                    src="/src/assets/img/slider/c7.jpg"
+                    draggable="false"
+                    alt=""
+                  />
+                </li>
+                <li class="slider__item">
+                  <img
+                    src="/src/assets/img/slider/c8.jpg"
+                    draggable="false"
+                    alt=""
+                  />
+                </li>
+                <li class="slider__item">
+                  <img
+                    src="/src/assets/img/slider/c9.jpg"
+                    draggable="false"
+                    alt=""
+                  />
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <button class="btn next">›</button>
+
+          <div class="dots"></div>
+        </section>
+
+        <section class="accordion">
+          <h2 class="accordion__title">Частые вопросы</h2>
+
+          <div class="accordion__item">
+            <button
+              class="accordion__header"
+              aria-expanded="false"
+              aria-controls="panel-1"
+            >
+              <span class="accordion__header_text">Часы работы</span>
+
+              <span class="accordion__header_icon"></span>
+            </button>
+
+            <div class="accordion__content" id="panel-1">
+              <div class="accordion__inner">
+                Пн–Чт 10:00–22:00 · Пт–Сб 10:00–23:00 · Вс 11:00–21:00
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button
+              class="accordion__header"
+              aria-expanded="false"
+              aria-controls="panel-2"
+            >
+              <span class="accordion__header_text">Как добраться</span>
+
+              <span class="accordion__header_icon"></span>
+            </button>
+
+            <div class="accordion__content" id="panel-2">
+              <div class="accordion__inner">
+                м. Тверская, 5 минут пешком. Вход со двора, домофон 42.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button
+              class="accordion__header"
+              aria-expanded="false"
+              aria-controls="panel-3"
+            >
+              <span class="accordion__header_text">
+                Детям и особые пожелания</span
+              >
+
+              <span class="accordion__header_icon"></span>
+            </button>
+
+            <div class="accordion__content" id="panel-3">
+              <div class="accordion__inner">
+                Детское меню и стульчики. Сообщите об аллергиях в форме
+                бронирования.
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="form-section">
+          <form id="form" class="form">
+            <h2 class="form__title">Бронирование стола</h2>
+
+            <p class="form__description">
+              Заполните поля — перезвоним для подтверждения.
+            </p>
+
+            <div class="form__field">
+              <label for="name" class="form__field_label">Имя</label>
+              <input type="text" name="name" id="name" class="input-primary" />
+              <span class="form__error" id="name-error"> </span>
+            </div>
+
+            <div class="form__field">
+              <label for="firstName" class="form__field_label">Фамилия</label>
+              <input
+                type="text"
+                name="firstName"
+                id="firstName"
+                class="input-primary"
+              />
+              <span class="form__error" id="firstName-error"> </span>
+            </div>
+
+            <div class="form__field">
+              <label for="email" class="form__field_label">Email</label>
+              <input
+                type="text"
+                name="email"
+                id="email"
+                class="input-primary"
+              />
+
+              <span class="form__error" id="email-error"> </span>
+            </div>
+
+            <div class="form__field">
+              <label for="phone" class="form__field_label">Телефон</label>
+              <input
+                type="text"
+                name="phone"
+                id="phone"
+                class="input-primary"
+              />
+              <span class="form__error" id="phone-error"> </span>
+            </div>
+
+            <button type="submit" class="form__action button-secondary">
+              Отправить
+            </button>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <div
+      class="modal hidden"
+      id="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal__overlay">
+        <div class="modal__inner">
+          <h2 class="modal__title">Заявка отправлена</h2>
+          <p class="modal__description">
+            Спасибо! Мы свяжемся с Вами в ближайшее время для подтверждения
+            брони.
+          </p>
+          <button class="modal__action" data-modal-close>Закрыть</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/js/main.js"></script>
+  </body>
+</html>

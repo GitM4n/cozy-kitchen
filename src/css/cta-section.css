@@ -1,0 +1,7 @@
+.cta__text-accent {
+  color: var(--color-primary);
+}
+
+.cta__text-accent:hover {
+  color: var(--color-text-primary);
+}

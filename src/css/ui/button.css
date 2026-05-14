@@ -1,0 +1,16 @@
+.button-primary{
+  padding: 14px 28px;
+  color: white;
+  background-color: var(--color-primary);
+  border-radius: 8px;
+  font-weight: 600;
+
+}
+
+.button-secondary{
+  padding: 14px 28px;
+  color: white;
+  background-color: var(--color-secondary);
+  border-radius: 8px;
+  font-weight: 600;
+}

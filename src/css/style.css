@@ -1,0 +1,13 @@
+@import "./normalize.css";
+@import "./global.css";
+@import "./ui/button.css";
+@import "./ui/input.css";
+
+@import "./header.css";
+@import './main.css';
+@import './hero-section.css';
+@import './cta-section.css';
+@import './slider-section.css';
+@import './accorderon-section.css';
+@import './form-section.css';
+@import './modal.css';

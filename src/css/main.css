@@ -1,0 +1,6 @@
+.main__content {
+  display: flex;
+  padding-top: 80px;
+  flex-direction: column;
+  gap: 40px;
+}
